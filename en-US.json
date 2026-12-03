@@ -1,0 +1,134 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "call santa",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "goodbye santa",
+            "bye santa",
+            "hang up",
+            "end the call"
+          ]
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "ShareNameIntent",
+          "slots": [
+            {
+              "name": "childName",
+              "type": "AMAZON.FirstName"
+            }
+          ],
+          "samples": [
+            "my name is {childName}",
+            "I am {childName}",
+            "I'm {childName}",
+            "this is {childName}",
+            "call me {childName}",
+            "it's {childName}",
+            "{childName}"
+          ]
+        },
+        {
+          "name": "WishListIntent",
+          "slots": [
+            {
+              "name": "giftItem",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "I want {giftItem}",
+            "I would like {giftItem}",
+            "I'm wishing for {giftItem}",
+            "for Christmas I want {giftItem}",
+            "put {giftItem} on my wish list",
+            "can I have {giftItem}",
+            "I want a {giftItem} for Christmas",
+            "my wish is {giftItem}"
+          ]
+        },
+        {
+          "name": "CheckNiceListIntent",
+          "slots": [],
+          "samples": [
+            "am I on the nice list",
+            "check the nice list",
+            "am I a good kid",
+            "have I been good",
+            "am I on the naughty or nice list",
+            "check my name on the list"
+          ]
+        },
+        {
+          "name": "ReindeerIntent",
+          "slots": [],
+          "samples": [
+            "how are the reindeer",
+            "how is Rudolph",
+            "tell me about the reindeer",
+            "how are Rudolph and the reindeer",
+            "are the reindeer ready",
+            "what are the reindeer doing"
+          ]
+        },
+        {
+          "name": "SantaJokeIntent",
+          "slots": [],
+          "samples": [
+            "tell me a joke",
+            "tell a Christmas joke",
+            "say something funny",
+            "make me laugh",
+            "do you know any jokes"
+          ]
+        },
+        {
+          "name": "ChatWithSantaIntent",
+          "slots": [
+            {
+              "name": "utterance",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "tell santa {utterance}",
+            "ask santa {utterance}",
+            "santa {utterance}",
+            "I like {utterance}",
+            "I love {utterance}",
+            "how is {utterance}",
+            "what about {utterance}",
+            "do you {utterance}"
+          ]
+        }
+      ],
+      "types": []
+    }
+  }
+}
