@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+lambda/node_modules/
+
+# ASK CLI local state & secrets
+.ask/
+.env
+*.pem
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
