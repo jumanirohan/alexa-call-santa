@@ -1,0 +1,46 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Call Santa Claus at the North Pole for a fun, magical conversation with kids!",
+          "examplePhrases": [
+            "Alexa, open call santa",
+            "Alexa, ask call santa to check the nice list",
+            "Alexa, tell call santa I want a bicycle"
+          ],
+          "keywords": [
+            "santa",
+            "santa claus",
+            "christmas",
+            "north pole",
+            "kids",
+            "holiday"
+          ],
+          "name": "Call Santa",
+          "description": "Have a magical, kid-safe voice conversation with Santa Claus! Kids can tell Santa their name, share their holiday wish list, check the Nice List, hear about Rudolph and the reindeer, and laugh at Santa's jokes."
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Say 'Alexa, open call santa' to start a conversation with Santa Claus.",
+      "category": "KIDS_AND_FAMILY",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "ask-custom-call-santa-default"
+        },
+        "interfaces": []
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": true,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}
